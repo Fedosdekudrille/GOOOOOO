@@ -1,0 +1,1 @@
+time=2024-05-27T23:21:25.585+03:00 level=INFO msg="Failed to load config: open config/local.yaml: The system cannot find the path specified."

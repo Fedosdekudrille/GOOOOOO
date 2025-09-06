@@ -1,0 +1,7 @@
+main_address: "http://localhost:8000"
+local_server:
+  port: 8002
+  student_number: 2
+  address: "http://localhost:8002"
+  dsn: "host=localhost user=postgres password=3772 port=5432 sslmode=disable"
+  dbname: "localdb1"

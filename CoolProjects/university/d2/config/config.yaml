@@ -1,0 +1,18 @@
+main_server:
+  port: 8000
+  student_number: 0
+  address: "http://localhost:8000"
+  dsn: "host=localhost user=postgres password=3772 port=5432 sslmode=disable"
+  dbname: "mydb"
+
+local_servers:
+  - port: 8001
+    student_number: 1
+    address: "http://localhost:8001"
+    dsn: "host=localhost user=admin password=3772 port=5432 sslmode=disable"
+    dbname: "localdb1"
+  - port: 8002
+    server_number: 2
+    address: "http://localhost:8002"
+    dsn: "host=localhost user=admin password=3772 port=5432 sslmode=disable"
+    dbname: "localdb2"
